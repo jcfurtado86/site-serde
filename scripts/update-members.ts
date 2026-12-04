@@ -382,7 +382,9 @@ async function main() {
     resolvedMembers.set(t.name.toLowerCase(), { curriculumLink: t.curriculumLink, imageUrl: t.imageUrl })
   }
   // Also include local ex-students data (replaces the old cache file mechanism)
-  for (const s of localData.students.filter(s => s.type === "ExStudent")) {
+  // Inclui alunos ativos do site: quem acabou de migrar para egresso no DGP saiu da
+  // tabela de estudantes, mas o link e a foto dele continuam no members.ts local.
+  for (const s of localData.students) {
     const key = s.name.toLowerCase()
     if (!resolvedMembers.has(key)) {
       resolvedMembers.set(key, { curriculumLink: s.curriculumLink, imageUrl: s.imageUrl })
@@ -431,6 +433,13 @@ async function main() {
     for (const completed of completedStudents) {
       const cParts = completed.split(" ")
       if (cParts.length < 2) continue
+      // Nome abreviado no Lattes: "katlen vanessa dos santos" é o começo de
+      // "katlen vanessa dos santos da silva". Exige ao menos 3 palavras em comum.
+      const [shorter, longer] = cParts.length <= parts.length ? [cParts, parts] : [parts, cParts]
+      if (shorter.length >= 3 && shorter.every((p, i) => p === longer[i])) {
+        console.log(`    ⚠ approximate match: "${name}" ≈ "${completed}"`)
+        return true
+      }
       if (cParts[0] !== first || cParts[cParts.length - 1] !== last) continue
       // If both have no middle parts, first+last is enough
       if (middleParts.size === 0 || cParts.length <= 2) {

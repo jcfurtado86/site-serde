@@ -50,6 +50,12 @@ function keepLocalOrder<T>(merged: T[], local: T[], key: (x: T) => string): T[] 
     .map((o) => o.item)
 }
 
+/** A API do Lattes nem sempre devolve os coautores na mesma ordem. */
+function sameAuthors(a: string[] = [], b: string[] = []): boolean {
+  const key = (xs: string[]) => xs.map(normalizeForComparison).sort().join("|")
+  return key(a) === key(b)
+}
+
 async function loadLocalData() {
   try {
     const pubs = await import("../src/app/context/data/publications")
@@ -89,6 +95,7 @@ function mergePublications(imported: PublicationProps[], local: PublicationProps
         link: (loc.link && loc.link !== "#") ? loc.link : imp.link,
         importance: loc.importance ?? imp.importance,
         scieloCitations: loc.scieloCitations ?? imp.scieloCitations,
+        authors: sameAuthors(loc.authors, imp.authors) ? loc.authors : imp.authors,
         jcrImpact: loc.jcrImpact ?? imp.jcrImpact,
       })
     } else {
@@ -122,7 +129,11 @@ function mergePatents(imported: PatentProps[], local: PatentProps[]): PatentProp
     const loc = localMap.get(key)
     if (loc) {
       matched.add(key)
-      merged.push({ ...imp, link: (loc.link && loc.link !== "#") ? loc.link : imp.link })
+      merged.push({
+        ...imp,
+        authors: sameAuthors(loc.authors, imp.authors) ? loc.authors : imp.authors,
+        link: (loc.link && loc.link !== "#") ? loc.link : imp.link,
+      })
     } else {
       merged.push(imp)
     }

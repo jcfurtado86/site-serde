@@ -3,6 +3,20 @@ import type { TCCProps } from "../types"
 export const tccs: TCCProps[] = [
   {
     title:
+      "Reactify: Plataforma Inteligente para Engenharia de Requisitos Ágil Baseada em React e React-m",
+    description: "",
+    link: "reactify-plataforma-inteligente-para-engenharia-de-requisitos-agil-baseada-em-react-e-react-m",
+    status: "Finalizado",
+    students: ["Luma Gabriela Andrade da Silva", "Katlen Vanessa dos Santos"],
+    advisor: "Julio Cezar Costa Furtado",
+    year: "2026",
+    keywords: "",
+    degree: "Graduação",
+    course: "Graduação em Ciência da Computação",
+    course_en: "Bachelor's in Computer Science",
+  },
+  {
+    title:
       "O Uso de Softwares Livres Como Solução Econômica e Estratégica na Administração Pública",
     description: "",
     link: "o-uso-de-softwares-livres-como-solucao-economica-e-estrategica-na-administracao-publica",
@@ -118,21 +132,6 @@ export const tccs: TCCProps[] = [
     course: "Graduação em Ciência da Computação",
     course_en: "Bachelor's in Computer Science",
     title_en: "Usability Evaluation of the Detran-AP Website",
-  },
-  {
-    title:
-      "Reactify: Uma Plataforma para Gestão Ágil de Requisitos de Software",
-    description: "",
-    link: "reactify-uma-plataforma-para-gestao-agil-de-requisitos-de-so",
-    status: "Em andamento",
-    students: ["Luma Gabriela Andrade da Silva", "Katlen Vanessa dos Santos"],
-    advisor: "Julio Cezar Costa Furtado",
-    year: "2026",
-    keywords: "",
-    degree: "Graduação",
-    course: "Graduação em Ciência da Computação",
-    course_en: "Bachelor's in Computer Science",
-    title_en: "Reactify: A Platform for Agile Software Requirements Management",
   },
   {
     title:

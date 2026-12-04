@@ -66,15 +66,6 @@ export const students: StudentProps[] = [
     degree: "Master",
   },
   {
-    name: "Danilo dos Santos Ferreira",
-    institution: "Unifap",
-    campus: "Campus Unifap",
-    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/7423437888188340",
-    imageUrl:
-      "/members/K1152393H2.jpg",
-    type: "Student",
-  },
-  {
     name: "Dario Rodrigues do Carmo",
     institution: "Unifap",
     campus: "Campus Unifap",
@@ -257,15 +248,6 @@ export const students: StudentProps[] = [
     type: "Student",
   },
   {
-    name: "Katlen Vanessa dos Santos da Silva",
-    institution: "Unifap",
-    campus: "Campus Unifap",
-    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/8478985982111322",
-    imageUrl:
-      "/members/K1160296T9.jpg",
-    type: "Student",
-  },
-  {
     name: "Kauê de Magalhães Brandão",
     institution: "Unifap",
     campus: "Campus Unifap",
@@ -337,15 +319,6 @@ export const students: StudentProps[] = [
     curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/7204917904633353",
     imageUrl:
       "/members/K1285411H0.jpg",
-    type: "Student",
-  },
-  {
-    name: "Luma Gabriela Andrade da Silva",
-    institution: "Unifap",
-    campus: "Campus Unifap",
-    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/4278102715514258",
-    imageUrl:
-      "/members/K1546897P6.jpg",
     type: "Student",
   },
   {
@@ -495,6 +468,15 @@ export const students: StudentProps[] = [
     type: "ExStudent",
   },
   {
+    name: "Danilo dos Santos Ferreira",
+    institution: "Unifap",
+    campus: "Campus Unifap",
+    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/7423437888188340",
+    imageUrl:
+      "/members/K1152393H2.jpg",
+    type: "ExStudent",
+  },
+  {
     name: "Davi Alberto Correa Silva do Carmo",
     institution: "Unifap",
     campus: "Campus Unifap",
@@ -586,6 +568,15 @@ export const students: StudentProps[] = [
     type: "ExStudent",
   },
   {
+    name: "Katlen Vanessa dos Santos da Silva",
+    institution: "Unifap",
+    campus: "Campus Unifap",
+    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/8478985982111322",
+    imageUrl:
+      "/members/K1160296T9.jpg",
+    type: "ExStudent",
+  },
+  {
     name: "Lorena Roberta Nunes Guimarães",
     institution: "Unifap",
     campus: "Campus Unifap",
@@ -610,6 +601,15 @@ export const students: StudentProps[] = [
     curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/6967787408321484",
     imageUrl:
       "/members/K1561560P9.jpg",
+    type: "ExStudent",
+  },
+  {
+    name: "Luma Gabriela Andrade da Silva",
+    institution: "Unifap",
+    campus: "Campus Unifap",
+    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/4278102715514258",
+    imageUrl:
+      "/members/K1546897P6.jpg",
     type: "ExStudent",
   },
   {
