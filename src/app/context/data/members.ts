@@ -532,6 +532,15 @@ export const students: StudentProps[] = [
     type: "ExStudent",
   },
   {
+    name: "Felipe da Silva Rodrigues",
+    institution: "Unifap",
+    campus: "Campus Unifap",
+    curriculumLink: "https://busca-cv-lattes.cnpq.br/curriculo/0365531274314110",
+    imageUrl:
+      "/members/0365531274314110.png",
+    type: "ExStudent",
+  },
+  {
     name: "Fernando Rafael Serra Neves",
     institution: "Unifap",
     campus: "Campus Unifap",
